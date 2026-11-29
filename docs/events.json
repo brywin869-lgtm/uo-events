@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T23:40:17Z",
+ "generated": "2026-11-29T07:26:47Z",
  "shards": [
   "Atlantic",
   "Pacific",
@@ -15,34 +15,6 @@
   "Origin"
  ],
  "events": [
-  {
-   "uid": "39560-1795291200-1795294800@uo.com",
-   "title": "Lake Superior - The Red Menace",
-   "shard": "Lake Superior",
-   "start": "2026-11-22T02:00:00Z",
-   "end": "2026-11-22T03:00:00Z",
-   "allDay": false,
-   "url": "https://uo.com/event/lake-superior-the-red-menace/",
-   "location": "Meet At Counselor Hall",
-   "tags": [
-    "EM Event"
-   ],
-   "approx": false
-  },
-  {
-   "uid": "40038-1795298400-1795302000@uo.com",
-   "title": "Baja EM Event",
-   "shard": "Baja",
-   "start": "2026-11-22T03:00:00Z",
-   "end": "2026-11-22T04:00:00Z",
-   "allDay": false,
-   "url": "https://uo.com/event/baja-em-event/",
-   "location": "",
-   "tags": [
-    "EM Event"
-   ],
-   "approx": false
-  },
   {
    "uid": "39570-1795377600-1795381200@uo.com",
    "title": "Catskills - Jailbreak",
