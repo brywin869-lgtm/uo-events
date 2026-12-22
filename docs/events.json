@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T00:34:59Z",
+ "generated": "2026-12-22T10:12:31Z",
  "shards": [
   "Atlantic",
   "Pacific",
@@ -15,20 +15,6 @@
   "Origin"
  ],
  "events": [
-  {
-   "uid": "40142-1797274800-1797280200@uo.com",
-   "title": "Napa Valley: Mini Event - The Frozen Gate",
-   "shard": "Napa Valley",
-   "start": "2026-12-15T03:00:00Z",
-   "end": "2026-12-15T04:30:00Z",
-   "allDay": false,
-   "url": "https://uo.com/event/napa-valley-mini-event-the-frozen-gate/",
-   "location": "",
-   "tags": [
-    "EM Event"
-   ],
-   "approx": false
-  },
   {
    "uid": "40138-1797364800-1797364800@uo.com",
    "title": "Great Lakes – Walrus Festival: The Hammy Awards!",
