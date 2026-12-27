@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T21:49:26Z",
+ "generated": "2026-12-27T05:44:18Z",
  "shards": [
   "Atlantic",
   "Pacific",
@@ -15,20 +15,6 @@
   "Origin"
  ],
  "events": [
-  {
-   "uid": "40156-1797710400-1797717600@uo.com",
-   "title": "Catskills - Solstice Snowflakes",
-   "shard": "Catskills",
-   "start": "2026-12-20T01:00:00Z",
-   "end": "2026-12-20T03:00:00Z",
-   "allDay": false,
-   "url": "https://uo.com/event/catskills-solstice-snowflakes/",
-   "location": "Meet At Counselor Hall",
-   "tags": [
-    "EM Event"
-   ],
-   "approx": false
-  },
   {
    "uid": "40158-1797796800-1797804000@uo.com",
    "title": "Lake Superior - Solstice Snowflakes",
