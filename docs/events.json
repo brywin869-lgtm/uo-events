@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T01:04:43Z",
+ "generated": "2026-12-28T11:28:55Z",
  "shards": [
   "Atlantic",
   "Pacific",
@@ -15,34 +15,6 @@
   "Origin"
  ],
  "events": [
-  {
-   "uid": "40158-1797796800-1797804000@uo.com",
-   "title": "Lake Superior - Solstice Snowflakes",
-   "shard": "Lake Superior",
-   "start": "2026-12-21T02:00:00Z",
-   "end": "2026-12-21T04:00:00Z",
-   "allDay": false,
-   "url": "https://uo.com/event/lake-superior-solstice-snowflakes/",
-   "location": "Meet At Counselor Hall",
-   "tags": [
-    "EM Event"
-   ],
-   "approx": false
-  },
-  {
-   "uid": "40210-1797789600-1797793200@uo.com",
-   "title": "Sonoma - Snowball Shenanigans",
-   "shard": "Sonoma",
-   "start": "2026-12-21T02:00:00Z",
-   "end": "2026-12-21T03:00:00Z",
-   "allDay": false,
-   "url": "https://uo.com/event/sonoma-snowball-shenanigans/",
-   "location": "",
-   "tags": [
-    "EM Event"
-   ],
-   "approx": false
-  },
   {
    "uid": "40144-1797879600-1797885000@uo.com",
    "title": "Napa Valley - The Great Yule Heist",
