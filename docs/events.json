@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T22:27:34Z",
+ "generated": "2026-12-29T07:06:13Z",
  "shards": [
   "Atlantic",
   "Pacific",
@@ -15,20 +15,6 @@
   "Origin"
  ],
  "events": [
-  {
-   "uid": "40144-1797879600-1797885000@uo.com",
-   "title": "Napa Valley - The Great Yule Heist",
-   "shard": "Napa Valley",
-   "start": "2026-12-22T03:00:00Z",
-   "end": "2026-12-22T04:30:00Z",
-   "allDay": false,
-   "url": "https://uo.com/event/napa-valley-the-great-yule-heist/",
-   "location": "",
-   "tags": [
-    "EM Event"
-   ],
-   "approx": false
-  },
   {
    "uid": "40217-1797973200-1797976800@uo.com",
    "title": "Baja - Return of the Solstice",
