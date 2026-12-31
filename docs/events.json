@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T23:37:48Z",
+ "generated": "2026-12-31T06:20:39Z",
  "shards": [
   "Atlantic",
   "Pacific",
@@ -15,20 +15,6 @@
   "Origin"
  ],
  "events": [
-  {
-   "uid": "40222-1798059600-1798063200@uo.com",
-   "title": "Origin - Return of the Solstice",
-   "shard": "Origin",
-   "start": "2026-12-24T03:00:00Z",
-   "end": "2026-12-24T04:00:00Z",
-   "allDay": false,
-   "url": "https://uo.com/event/origin-return-of-the-solstice/",
-   "location": "",
-   "tags": [
-    "EM Event"
-   ],
-   "approx": false
-  },
   {
    "uid": "40215-1798657200-1798660800@uo.com",
    "title": "*Pacific* - Happy New Year!",
