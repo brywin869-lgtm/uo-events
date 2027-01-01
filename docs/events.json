@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T23:36:30Z",
+ "generated": "2027-01-01T06:53:54Z",
  "shards": [
   "Atlantic",
   "Pacific",
@@ -24,6 +24,62 @@
    "allDay": false,
    "url": "https://uo.com/event/pacific-happy-new-year/",
    "location": "Castle Blackthorn Courtyard",
+   "tags": [
+    "EM Event"
+   ],
+   "approx": false
+  },
+  {
+   "uid": "40266-1799179200-1799179200@uo.com",
+   "title": "Great Lakes – Brialla's Journey",
+   "shard": "Great Lakes",
+   "start": "2027-01-06T02:00:00Z",
+   "end": "2027-01-06T02:00:00Z",
+   "allDay": false,
+   "url": "https://uo.com/event/great-lakes-briallas-journey-5/",
+   "location": "Great Lakes – Counselor Hall",
+   "tags": [
+    "EM Event"
+   ],
+   "approx": false
+  },
+  {
+   "uid": "40262-1799440200-1799443800@uo.com",
+   "title": "LA - Hangover Heist",
+   "shard": "Lake Austin",
+   "start": "2027-01-09T01:30:00Z",
+   "end": "2027-01-09T02:30:00Z",
+   "allDay": false,
+   "url": "https://uo.com/event/la-hangover-heist/",
+   "location": "Vesper Bank",
+   "tags": [
+    "EM Event"
+   ],
+   "approx": false
+  },
+  {
+   "uid": "40213-1799604000-1799607600@uo.com",
+   "title": "Sonoma - Manic Moongates!",
+   "shard": "Sonoma",
+   "start": "2027-01-11T02:00:00Z",
+   "end": "2027-01-11T03:00:00Z",
+   "allDay": false,
+   "url": "https://uo.com/event/sonoma-manic-moongates/",
+   "location": "",
+   "tags": [
+    "EM Event"
+   ],
+   "approx": false
+  },
+  {
+   "uid": "40268-1799784000-1799784000@uo.com",
+   "title": "Great Lakes – Royal Spy Mission",
+   "shard": "Great Lakes",
+   "start": "2027-01-13T02:00:00Z",
+   "end": "2027-01-13T02:00:00Z",
+   "allDay": false,
+   "url": "https://uo.com/event/great-lakes-royal-spy-mission-326/",
+   "location": "Great Lakes – Counselor Hall",
    "tags": [
     "EM Event"
    ],
